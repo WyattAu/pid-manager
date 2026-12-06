@@ -1,0 +1,14 @@
+# pid-manager
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [pid-manager](https://docs.rs/pid-manager): v?, 
+
+## Docs
+
+- [pid-manager site](https://pid-manager.wyattau.com/)
+- [Source](https://github.com/WyattAu/pid-manager)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
