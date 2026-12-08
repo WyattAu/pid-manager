@@ -1,10 +1,10 @@
 # pid-manager
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> PID file management with RAII cleanup and process liveness checks. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [pid-manager](https://docs.rs/pid-manager): v?, 
+- [pid-manager](https://docs.rs/pid-manager): v0.1.0, PID file management with RAII cleanup and process liveness checks
 
 ## Docs
 
